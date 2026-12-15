@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+#include <string>
+#include <algorithm> 
+#include <vector>
+#include <climits>
+#include <unordered_map>
+
+
+int main(){
+
+    int t;
+    cin >> t;
+
+    while(t--){
+
+        int a,b;
+        cin >> a >> b;
+
+        if(a<=b){
+            cout << -1 << endl;
+        }
+        else{
+            cout << min(b,a-b) << endl;
+        }
+
+    }
+
+
+}
